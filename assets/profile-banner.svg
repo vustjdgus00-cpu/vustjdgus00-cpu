@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Quantitative Research and Data Science</title>
+<desc id="desc">A dark navy banner with subtle blue statistical curves and portfolio title.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="1" stop-color="#102642"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb" stop-opacity=".18"/><stop offset=".55" stop-color="#60a5fa" stop-opacity=".72"/><stop offset="1" stop-color="#bfdbfe" stop-opacity=".45"/></linearGradient></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+<g stroke="#263b56" stroke-width="1" opacity=".45"><path d="M650 40H1160M650 95H1160M650 150H1160M650 205H1160M650 260H1160"/><path d="M700 30V270M800 30V270M900 30V270M1000 30V270M1100 30V270"/></g>
+<path d="M650 208 C710 205 735 180 780 185 S850 220 900 171 965 150 1005 163 1075 98 1125 111 1150 75 1180 64" fill="none" stroke="url(#line)" stroke-width="4"/>
+<path d="M650 228 C715 226 740 222 788 198 S858 168 900 194 958 213 1002 181 1067 174 1110 146 1150 158 1180 127" fill="none" stroke="#38bdf8" stroke-opacity=".32" stroke-width="2"/>
+<g fill="#93c5fd"><circle cx="900" cy="171" r="4"/><circle cx="1005" cy="163" r="4"/><circle cx="1125" cy="111" r="4"/></g>
+<text x="72" y="109" fill="#93c5fd" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3">STATISTICS · FINANCIAL TIME SERIES</text>
+<text x="72" y="167" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700">Quantitative Research</text>
+<text x="72" y="212" fill="#dbeafe" font-family="Arial, Helvetica, sans-serif" font-size="25">Data Science Portfolio</text>
+<rect x="72" y="240" width="66" height="3" rx="1.5" fill="#60a5fa"/>
+</svg>
