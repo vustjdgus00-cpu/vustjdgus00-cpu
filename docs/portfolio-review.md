@@ -14,10 +14,10 @@
 
 | Material | Observed status | Recommendation |
 |---|---|---|
-| Profile repository created in this task | Public | Contains only public-safe portfolio summaries and reusable workflow documentation |
+| Profile repository created in this task | Public | Contains public-safe portfolio summaries and reusable workflow documentation |
 | Existing portfolio index | Public | Keep curated; continue separating completed evidence from plans and limitations |
-| Public-data dashboard | Public | README describes data scope and limits; review bundled files and source-data rights before further expansion |
-| Six remaining GitHub repositories | Private | Keep private until data, source, competition rules, and team rights are checked individually |
+| FOODSAFE source repository | Private; public demo and summary exist | Preserve private visibility; link to its public summary and demo, not the source repo |
+| Six other existing project/archive repositories | Private | Keep private until data, source, competition rules, and team rights are checked individually |
 | Quant Adaptive | Public-safe project notes exist; no separate repository confirmed | Treat as the Quant Regime Lab research track until a standalone repository is verified |
 | BOND FLOW AX | No separate repository confirmed in the accessible account listing | Do not add contest data, team materials, or unverified results to the public profile |
 | Other coursework and competitions | Some activities appear in the public index; not all source files were inspected | Publish only after confirming contribution, rights, and results |
@@ -28,9 +28,9 @@
 |---:|---|---|
 | 1 | Quant Adaptive | Best fit to quantitative research goals; data pipeline and EDA stage, with strategy and backtest still planned |
 | 2 | Quant Regime Lab | Demonstrates a financial time-series learning path; no validated trading strategy yet |
-| 3 | FOODSAFE | Strongest inspectable public data application; repository documents identifier-based linkage and interpretation limits |
+| 3 | FOODSAFE | Inspectable public summary and deployment; source repository remains private |
 | 4 | EXITFLOW / FlowAI | GIS and simulation prototype with artifact checks; no measured real-world congestion effect |
-| 5 | R.HOPE | NLP application research; source package and portfolio notes avoid personal records and clinical claims |
+| 5 | R.HOPE | NLP application research; public examples and portfolio notes avoid personal records and clinical claims |
 | 6 | Chungnam rice-yield study | Research-presentation experience; source data, analysis code, and model metrics need verification |
 
 The profile links to public-safe summaries and repositories only. Private project sources are not linked or pinned.
