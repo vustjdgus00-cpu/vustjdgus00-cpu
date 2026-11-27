@@ -13,9 +13,9 @@ Status is based on repository README files and the existing public portfolio pag
 ## FOODSAFE
 - **Purpose:** explore public HACCP, inspection, recall, and enforcement records together through official identifiers.
 - **Technology:** Python, pandas, Streamlit, preprocessing and automated checks.
-- **Evidence in project README:** QA snapshot dated 2026-09-28 reports 52,793 certifications, 40 direct inspection-to-recall event links, 14 analysis menus, and 17 passing automated tests. Not rerun in this portfolio review.
+- **Evidence in the private repository README:** QA snapshot dated 2026-09-28 reports 52,793 certifications, 40 direct inspection-to-recall event links, 14 analysis menus, and 17 passing automated tests. Not rerun in this portfolio review.
 - **Limitations:** no full inspection denominator, so no inspection failure rate or predictive risk score; static data snapshot; linked records are not evidence of causation or current legal status.
-- **Public access:** [repository](https://github.com/vustjdgus00-cpu/foodsafe-haccp-dashboard) and [deployed dashboard](https://foodsafe-haccp-dashboard-yvyajtdpxdwrdjzhy5at9b.streamlit.app/).
+- **Public access:** [published project summary](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/foodsafe.md) and [deployed dashboard](https://foodsafe-haccp-dashboard-yvyajtdpxdwrdjzhy5at9b.streamlit.app/). The source repository is private.
 
 ## EXITFLOW / FlowAI
 - **Purpose:** prototype crowd-exit dispersion and route exploration for a large event context.
