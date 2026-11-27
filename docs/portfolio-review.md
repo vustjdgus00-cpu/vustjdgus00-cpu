@@ -1,47 +1,43 @@
 # Portfolio setup review
 
 **Review date:** 2026-11-28 (KST)  
-**Scope:** connected GitHub account, accessible repository metadata and project README/public portfolio pages. This is a content and exposure review, not a full clone-based code or secret scan.
+**Scope:** connected GitHub account, accessible repository metadata, README files, and public portfolio pages. This is a content and exposure review, not a full clone-based code or secret scan.
 
 ## Completed
 - Confirmed connected account vustjdgus00-cpu.
-- Created this special public profile repository with the requested description.
-- Reviewed all 8 repositories returned by the account repository listing. Seven are private; data-science-portfolio is public.
-- Read existing README files for those 8 repositories and the public reference profile README.
-- Built the profile README, project catalog, reusable project README template, cross-platform workflow, and this review.
+- Created the special public profile repository with the requested description.
+- Reviewed all 8 existing repositories returned by the account listing: 7 are private and 1 is public.
+- Read the existing README files and the public reference profile README.
+- Added the profile README, banner artwork, project catalog, reusable template, and Windows/macOS workflow.
 
-## Access and publication decisions
+## Visibility and publication review
 
-| Repository / material | Visibility observed | Action / public recommendation |
+| Material | Observed status | Recommendation |
 |---|---|---|
-| vustjdgus00-cpu (profile) | Public; created in this task | Profile README and public-safe banner and guides |
-| data-science-portfolio | Public | Retain as curated public index; it already separates completed evidence, planned work, and sensitive/source exclusions |
-| foodsafe-haccp-dashboard | Public | Existing README documents public-data provenance and interpretation limits; recheck bundled files, rights, and current deployment before further expansion |
-| quant-regime-lab | Private | Keep source private for now; public-safe notebook copies and notes already exist in the portfolio repository |
-| exitflow-flowai | Private | Keep source private pending team/right review; README points to a live production domain, but public source release is not implied |
-| aurora-trustops | Private | Keep private. README reports partial backup and uninspected ZIPs / unavailable latest app source; do not publish source or business data |
-| rhope-ai | Private | Keep private. README says model binaries, private records, and unapproved metrics are withheld |
-| steel-bridge-ai | Private | Keep private pending review of embedded company material and redistribution rights |
-| my-project-archive | Private | Keep private; central archive index includes backup state and private project inventory |
-| Quant Adaptive | Public-safe notes in portfolio; no separate repo confirmed in account listing | Treat as a research track within Quant Regime Lab until a standalone repository is confirmed |
-| BOND FLOW AX | No separate repository confirmed in the account listing | Do not publish official contest data, team work, or detailed results from this review |
-| Other coursework / contests | Some are listed in the public portfolio; source not all independently inspected | Add only after confirming files, contribution, source rights, and results |
+| Profile repository created in this task | Public | Contains only public-safe portfolio summaries and reusable workflow documentation |
+| Existing portfolio index | Public | Keep curated; continue separating completed evidence from plans and limitations |
+| Public-data dashboard | Public | README describes data scope and limits; review bundled files and source-data rights before further expansion |
+| Six remaining GitHub repositories | Private | Keep private until data, source, competition rules, and team rights are checked individually |
+| Quant Adaptive | Public-safe project notes exist; no separate repository confirmed | Treat as the Quant Regime Lab research track until a standalone repository is verified |
+| BOND FLOW AX | No separate repository confirmed in the accessible account listing | Do not add contest data, team materials, or unverified results to the public profile |
+| Other coursework and competitions | Some activities appear in the public index; not all source files were inspected | Publish only after confirming contribution, rights, and results |
 
-Private repository names above are listed because the review is intended for the account owner. Keep this report in the profile repository only if comfortable with those names being publicly visible; remove the private-project rows before external sharing if preferred.
+## Representative projects selected
 
-## Representative work
-1. Quant Adaptive — strongest fit to the long-term quantitative research direction; currently data pipeline and EDA stage.
-2. Quant Regime Lab — foundational financial time-series exploration; no validated strategy yet.
-3. FOODSAFE — strongest public, inspectable data application with explicit linkage and interpretation limits.
-4. EXITFLOW — GIS/simulation prototype with documented artifact checks; real-world impact is not measured.
-5. R.HOPE — NLP application research; model and clinical claims are explicitly constrained.
-6. Chungnam rice-yield study — statistical research/presentation track; performance claims await source/code verification.
+| Rank | Project | Fit and current evidence |
+|---:|---|---|
+| 1 | Quant Adaptive | Best fit to quantitative research goals; data pipeline and EDA stage, with strategy and backtest still planned |
+| 2 | Quant Regime Lab | Demonstrates a financial time-series learning path; no validated trading strategy yet |
+| 3 | FOODSAFE | Strongest inspectable public data application; repository documents identifier-based linkage and interpretation limits |
+| 4 | EXITFLOW / FlowAI | GIS and simulation prototype with artifact checks; no measured real-world congestion effect |
+| 5 | R.HOPE | NLP application research; source package and portfolio notes avoid personal records and clinical claims |
+| 6 | Chungnam rice-yield study | Research-presentation experience; source data, analysis code, and model metrics need verification |
 
-The public profile links only to safe existing portfolio summaries or public repositories. Private repositories are not pinned or linked directly.
+The profile links to public-safe summaries and repositories only. Private project sources are not linked or pinned.
 
-## Limits of this review
-- No local clone or recursive file-by-file scan of the full repositories was performed.
-- No history-wide secret scan, license audit, app security assessment, fresh project execution, or full mobile-device check was performed.
-- Public profile contribution card is provided by an external service; availability and rate limits are outside GitHub.
-- Historical metrics in portfolio notes are not presented as newly rerun results.
-- GitHub profile pinning is account/UI-dependent. Only suitable public showcase repositories should be pinned; no private repositories were pinned.
+## Review limits
+- No local clone or recursive file-by-file scan of full repositories was performed.
+- No history-wide secret scan, license audit, application security assessment, fresh project execution, or physical mobile-device check was performed.
+- Historical numbers in project documents are attributed to those records and were not rerun for this review.
+- The activity card uses an external service and may be rate-limited or unavailable.
+- The GitHub account listing included 8 repositories before the new profile repository; private repository contents remain private.
