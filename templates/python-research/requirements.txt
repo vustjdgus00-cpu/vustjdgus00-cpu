@@ -1,0 +1,6 @@
+# Add only direct dependencies used by this project.
+# Pin tested versions when reproducibility requires it.
+pandas
+numpy
+matplotlib
+jupyter
