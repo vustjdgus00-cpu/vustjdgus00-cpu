@@ -1,97 +1,111 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Quantitative Research & Data Science" width="100%"></p>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Quantitative Research & Data Science" width="100%">
+</p>
 
-[한국어](#한국어) · [English](#english)
+<p align="center">
+  <strong>Quantitative Research · Financial Markets · Applied AI</strong><br>
+  통계적 사고에서 출발해 금융시장을 연구하고, 다양한 현실 문제에 도전합니다.
+</p>
 
-## 한국어
+<p align="center">
+  <a href="https://github.com/vustjdgus00-cpu/data-science-portfolio">Project Portfolio</a> ·
+  <a href="https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/activities.md">More Activities</a> ·
+  <a href="#english">English</a>
+</p>
 
-# Quantitative Research & Data Science
+## 01 · Research Direction
 
-**통계적 사고를 바탕으로 금융·산업·사회 문제를 데이터와 AI로 해결합니다.**
+퀀트 리서치와 트레이딩을 장기적인 목표로 삼아 수리통계학, 금융 시계열, 머신러닝을 공부하고 있습니다. 금융뿐 아니라 제조, 공공데이터, 사회문제 등 다양한 분야의 공모전과 해커톤에 도전하며 분석부터 구현, 검증까지 경험을 쌓고자 합니다.
 
-호서대학교 빅데이터AI학과 재학. 수리통계학, 금융 시계열, 머신러닝을 공부하며 재현 가능한 연구와 데이터 기반 소프트웨어를 개발하고 있습니다. 장기적으로 통계·금융공학 대학원 진학과 퀀트 리서치·트레이딩을 목표로 합니다.
+- **Quantitative Finance** — 시장 국면, 자산배분, 트레이딩 전략 및 리스크 분석
+- **Statistics & Machine Learning** — 확률론, 통계적 추론, 예측 모형과 검증
+- **Competitions & Hackathons** — 실제 문제 정의, 데이터 분석, AI 프로토타입 개발
 
-## 프로젝트 상세 포트폴리오
+## 02 · Current Research
 
-### 01 · Financial AI & Quantitative Research
+### [QUANT ADAPTIVE / Quant Regime Lab](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/quant-regime-lab.md)
 
-| 프로젝트 | 주요 분석 및 구현 | 진행 상태 |
-|---|---|---|
-| [QUANT ADAPTIVE / Quant Regime Lab](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/quant-regime-lab.md) | 9개 ETF·VIX·무위험금리 데이터 수집, 수익률·변동성, 품질검증. 시장 국면 추정과 백테스트는 후속 연구 | 개인 연구 진행 중 |
-| [자리핏 FinAI Pro](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/jarifit-finai-pro.md) | 상권 매출 예측 및 창업금융 시뮬레이션 | 웹 프로토타입 |
-| [HANA FACT TRACE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/hana-fact-trace.md) | 투자정보와 공시 시점·정정 이력 검증 | 파일럿 연구 |
-| [AURORA TRUSTOPS](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/aurora-trustops.md) | 거래처 관계 분석, 승인 통제 및 감사 지원 | 감사 코드·프로토타입 |
+**Multi-Asset Research · Market Regime · Systematic Trading**
 
-### 02 · Data Analytics & Statistical Research
+9개 ETF와 VIX 등 금융 데이터를 활용하는 개인 연구 프로젝트입니다.
 
-| 프로젝트 | 주요 분석 및 구현 | 진행 상태 |
-|---|---|---|
-| [FOODSAFE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/foodsafe.md) | HACCP 공공데이터 정제·통합·품질검증 및 대시보드 | 구현·검수 기록 |
-| [충남 논벼 수확량 예측](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/chungnam-rice-yield.md) | 기상 데이터 기반 농업 생산량 분석 | 학술제 발표 |
-| 청소년 우울감 예측 | 청소년 건강 데이터 기반 머신러닝 분류 | 교과 프로젝트 |
-
-### 03 · Applied AI & Software Engineering
-
-| 프로젝트 | 주요 분석 및 구현 | 진행 상태 |
-|---|---|---|
-| **BOND FLOW AX** | 제조현장 생산계획 의사결정 지원 및 가상공장 시뮬레이션 | 2026 현장문제 AX 해커톤 팀 프로젝트 |
-| [EXITFLOW / EXITFLOW NEXT](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/exitflow-next.md) | GIS 기반 행사 퇴장 분산 시뮬레이션과 AI 인터페이스 | 프로토타입·시연 |
-| [R.HOPE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/rhope-ai.md) | 한국어 NLP 기반 발화 분석과 사전상담 지원 | 연구용 코드·시연 |
-| [GOLDEN-LINK 119](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/golden-link-119.md) | 화재 대응공백 분석 및 의용소방대 지원 설계 | 시연 기록 |
-
-## 공모전 및 추가 활동 기록
-
-| 분야 | 활동 | 수행 범위 |
-|---|---|---|
-| 제조 AX | BOND FLOW AX | 2026 현장문제 AX 업무혁신 해커톤 본선 팀 프로젝트 |
-| 기업 AX | AURORA TRUSTOPS | 삼일PwC AX 인재전쟁 프로젝트 |
-| 사회문제·AI | EXITFLOW / EXITFLOW NEXT | 사회문제 해결 및 엘리스 AI 챌린지 프로젝트 |
-| 금융 AI | 자리핏 FinAI Pro · HANA FACT TRACE | 창업금융·공시정보 관련 프로젝트 |
-| 학술 연구 | 충남 논벼 수확량 예측 | 대학 학술제 발표 |
-| 산업 AI | STEEL BRIDGE AI | 철강 공급·수요 매칭 기획 |
-| 재난 안전 | FIRE TRACE 119 · HOME-SHIELD 119 | 프로젝트 기획 |
-| 공공 데이터 | FactData · GovTech | 기획 자료 |
-| 데이터 해커톤 | 뉴스빅데이터 해커톤 | 프로젝트 자료 |
-| 환경·최적화 | 폐플라스틱 공급망 | 연구계획 |
-| 로봇 | AI 로봇 해커톤 | 아이디어 자료 |
-| 영상 | MONEY ARRIVED | 기획 자료 |
-
-*기획 및 참가 기록은 수상이나 완성된 소프트웨어를 의미하지 않습니다.*
-
-## 기술 및 학습
-
-| 영역 | 도구·학습 분야 |
+| 연구 단계 | 진행 상태 |
 |---|---|
-| Statistics | 확률론 · 수리통계학 · 다변량 분석 |
-| Data Science | Python · pandas · NumPy · SQL · Jupyter |
-| Machine Learning | scikit-learn · 모델 검증 · 데이터 전처리 |
-| Quantitative Finance | 금융 시계열 · ETF · 변동성 · 백테스트 설계 |
-| Development | Git · GitHub · VS Code · Streamlit · JavaScript |
+| 금융 데이터 수집 및 품질검증 | 구현 |
+| 수익률·변동성 분석 및 EDA | 진행 중 |
+| 시장 국면 추정 및 자산배분 | 연구 예정 |
+| 전략 백테스트 및 리스크 평가 | 연구 예정 |
 
-[별도 포트폴리오 저장소 및 공개 코드 예제](https://github.com/vustjdgus00-cpu/data-science-portfolio)
+[공개 분석 코드 및 연구 기록](https://github.com/vustjdgus00-cpu/data-science-portfolio/tree/main/projects/quant-regime-lab)
 
-원본 데이터, 팀 소스코드, 제출 기획서, 내부 문서 및 영상은 비공개 저장소에 보관합니다. 공개 포트폴리오는 검토된 설명과 예제로 제한하며, 시뮬레이션과 실제 현장 성과, 구현과 연구 계획을 구분합니다.
+## 03 · Selected Projects
+
+| Project | Research & Application |
+|---|---|
+| **BOND FLOW AX** | 제조 AX · 와이어 본딩 생산계획 및 가상공장 시뮬레이션 |
+| [EXITFLOW / EXITFLOW NEXT](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/exitflow-next.md) | GIS · 행사 퇴장 분산 시뮬레이션 및 AI 프로토타입 |
+| [AURORA TRUSTOPS](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/aurora-trustops.md) | 기업 AX · 거래처 관계 분석 및 승인 통제 |
+| [HANA FACT TRACE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/hana-fact-trace.md) | 금융 AI · 공시 이력 검증 파일럿 |
+| [FOODSAFE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/foodsafe.md) | 데이터 분석 · HACCP 공공데이터 품질검증 및 대시보드 |
+| [자리핏 FinAI Pro](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/jarifit-finai-pro.md) | 금융 AI · 상권 매출 예측 및 창업금융 프로토타입 |
+
+[전체 프로젝트 및 공개 코드 보기 →](https://github.com/vustjdgus00-cpu/data-science-portfolio)
+
+## 04 · Competitions & Research Activities
+
+| 시기 | 활동 | 프로젝트 |
+|---|---|---|
+| 2026.11.27–28 | 현장문제 AX 업무혁신 해커톤 · 본선 팀 프로젝트 | BOND FLOW AX |
+| 2026.11 | 엘리스 AI Challenge · 개발 및 제출 준비 | EXITFLOW NEXT |
+| 2026.11 | AX 인재전쟁 × 삼일PwC · 프로젝트 | AURORA TRUSTOPS |
+| 2026.11 | 사회문제 해결 공모전 · 1차 합격 기록 | EXITFLOW |
+| 2026.11 | 학술 연구 발표 | 충남 논벼 수확량 예측 |
+| 2026.09.07 | 금융 AI Challenge · 제출 기록 | 자리핏 FinAI Pro |
+
+<details>
+<summary><strong>Additional Projects & Activities</strong></summary>
+
+<br>
+
+- [R.HOPE](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/rhope-ai.md) — 한국어 NLP 연구용 프로토타입
+- [GOLDEN-LINK 119](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/golden-link-119.md) — 화재 대응공백 분석 및 지원 설계
+- STEEL BRIDGE AI — 철강 공급·수요 매칭 기획
+- FIRE TRACE 119 · HOME-SHIELD 119 — 재난안전 프로젝트 기획
+- FactData · GovTech — 공공데이터 기획
+- 뉴스빅데이터 해커톤 · AI 로봇 해커톤 — 프로젝트 및 아이디어 자료
+- 폐플라스틱 공급망 — 최적화 연구계획
+- MONEY ARRIVED — 기획 자료
+- 청소년 우울감 예측 — 머신러닝 학습 프로젝트
+
+[추가 활동 목록](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/activities.md)
+
+</details>
+
+<sub>활동 시점은 확인된 기록 기준이며, 기획·개발·참가를 수상 실적으로 표시하지 않습니다.</sub>
+
+## 05 · Tools & Learning
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-334155?style=flat-square">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+</p>
+
+**Study areas:** Mathematical Statistics · Financial Time Series · Statistical Learning · Portfolio Research · Reproducible Analysis
 
 ---
 
 ## English
 
-**Big Data & AI undergraduate | Statistics · Quantitative Finance · Applied AI**
+I aim to grow in quantitative research and systematic trading, studying statistics, financial time series and machine learning. Alongside independent financial research, I pursue competitions and hackathons across finance, industry and public data to develop practical problem-solving skills.
 
-I study mathematical statistics, machine learning and financial time series at Hoseo University, with an interest in reproducible research and quantitative trading.
+**Current focus:** multi-asset ETF research, market regimes, systematic strategy development and rigorous model validation.
 
-### Selected research and projects
+[Explore my portfolio](https://github.com/vustjdgus00-cpu/data-science-portfolio)
 
-- **Quant Adaptive / Quant Regime Lab** — ETF data pipelines, exploratory analysis and planned market-regime research.
-- **BOND FLOW AX** — team hackathon project on manufacturing decision support.
-- **AURORA TRUSTOPS** — enterprise AI and approval controls.
-- **FOODSAFE** — public food-safety data integration and analysis.
-- **EXITFLOW** — crowd-egress simulation and GIS-based AI prototype.
-- **R.HOPE** — Korean NLP research prototype.
-- **Rice-yield study** — university symposium presentation.
-
-**Tools:** Python · SQL · pandas · NumPy · Jupyter · Git · scikit-learn · Streamlit.
-
-[Portfolio and selected examples](https://github.com/vustjdgus00-cpu/data-science-portfolio)
-
-Original data, internal documents and team repositories are private. Public descriptions distinguish demonstrated work from future research.
-
+<sub>Team source code, sensitive data and internal documents remain private. Public descriptions distinguish prototypes, simulated outcomes and future research from verified results.</sub>
