@@ -48,7 +48,7 @@
 ---
 
 ### EXITFLOW NEXT
-<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.11.22`
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> <img alt="심사 중" src="https://img.shields.io/badge/%EC%8B%AC%EC%82%AC_%EC%A4%91-8a641f?style=flat-square"> &nbsp; `2026.11.22`
 
 **엘리스 AI Challenge**  
 AI 기반 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색 서비스.
@@ -58,7 +58,7 @@ AI 기반 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색 서비�
 ---
 
 ### EXITFLOW
-<img alt="1차 합격" src="https://img.shields.io/badge/1%EC%B0%A8_%ED%95%A9%EA%B2%A9-27675e?style=flat-square"> &nbsp; `2026.11.03`
+<img alt="1차 합격" src="https://img.shields.io/badge/1%EC%B0%A8_%ED%95%A9%EA%B2%A9-27675e?style=flat-square"> <img alt="대회 진행 중" src="https://img.shields.io/badge/%EB%8C%80%ED%9A%8C_%EC%A7%84%ED%96%89_%EC%A4%91-8a641f?style=flat-square"> &nbsp; `2026.11.03`
 
 **2026 AI·디지털 기반 사회문제 해결 챌린지**  
 GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 안전 귀가 지원 서비스.
