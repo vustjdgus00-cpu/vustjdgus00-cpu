@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Quantitative Research</title>
+<desc id="desc">Minimal dark editorial banner with an abstract statistical curve, not market data.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#15252c"/></linearGradient>
+  <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58b8aa" stop-opacity=".16"/><stop offset=".6" stop-color="#65d9c3"/><stop offset="1" stop-color="#a0e8d8" stop-opacity=".75"/></linearGradient>
+</defs>
+<rect width="1200" height="260" rx="16" fill="url(#background)"/>
+<rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#34434a"/>
+<path d="M58 46h38" stroke="#79d9c6" stroke-width="3" stroke-linecap="round"/>
+<text x="58" y="78" fill="#9bb4b6" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="3">RESEARCH · EXPERIMENT · BUILD</text>
+<text x="55" y="140" fill="#f3f7f6" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-1">Quantitative Research</text>
+<text x="58" y="182" fill="#b9cbcc" font-family="Arial, Helvetica, sans-serif" font-size="21">Statistics / Financial Markets / Applied AI</text>
+<g transform="translate(765 46)">
+  <path d="M0 0V166H371 M0 124H371 M0 83H371 M0 42H371 M93 0V166 M186 0V166 M279 0V166 M371 0V166" fill="none" stroke="#648284" stroke-opacity=".17"/>
+  <path d="M0 148C38 144 58 123 84 127S133 152 167 106 217 74 240 92 291 90 315 54 348 37 371 15" fill="none" stroke="url(#curve)" stroke-width="3"/>
+  <path d="M0 150C57 154 93 140 140 118S208 109 253 89 324 66 371 51" fill="none" stroke="#7b989b" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 7"/>
+  <circle cx="371" cy="15" r="4.5" fill="#a0e8d8"/>
+</g>
+</svg>
