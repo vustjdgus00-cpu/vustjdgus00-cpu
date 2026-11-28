@@ -47,6 +47,16 @@
 
 ---
 
+### EXITFLOW NEXT
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.11.22`
+
+**엘리스 AI Challenge**  
+AI 기반 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색 서비스.
+
+<sub>Applied AI · GIS · Decision Support</sub>
+
+---
+
 ### EXITFLOW
 <img alt="1차 합격" src="https://img.shields.io/badge/1%EC%B0%A8_%ED%95%A9%EA%B2%A9-27675e?style=flat-square"> &nbsp; `2026.11.03`
 
@@ -87,9 +97,6 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 
 **충남 논벼 수확량 예측** &nbsp; `2026.11.23` · 학술제 발표자료  
 기상 데이터 기반 농업 생산량 예측 연구.
-
-**EXITFLOW NEXT** &nbsp; `2026.11` · 프로토타입 제작  
-엘리스 AI Challenge — 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색.
 
 **FOODSAFE / HACCP** &nbsp; `2026` · 데이터 분석·대시보드 개발  
 한국식품안전관리인증원 공공데이터 분석·활용 경진대회 관련 식품안전 우선관리 연구.
