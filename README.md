@@ -38,7 +38,7 @@
 ## 02 · Competitions & Hackathons
 
 ### BOND FLOW AX
-<img alt="본선 참가" src="https://img.shields.io/badge/본선_참가-27675e?style=flat-square"> &nbsp; `2026.11.27–28`
+<img alt="본선 진출" src="https://img.shields.io/badge/%EB%B3%B8%EC%84%A0_%EC%A7%84%EC%B6%9C-27675e?style=flat-square"> &nbsp; `2026.11.27–28`
 
 **2026 현장문제 AX 업무혁신 아이디어 해커톤**  
 반도체 와이어 본딩 공정의 병목 완화를 위한 AI 생산계획 지원 및 가상공장 시뮬레이션.
@@ -48,7 +48,7 @@
 ---
 
 ### EXITFLOW
-<img alt="1차 합격" src="https://img.shields.io/badge/1차_합격-27675e?style=flat-square"> &nbsp; `2026.11.03 기획서 제출 기록`
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.11.03`
 
 **2026 AI·디지털 기반 사회문제 해결 챌린지**  
 GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 안전 귀가 지원 서비스.
@@ -58,7 +58,7 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 ---
 
 ### R.HOPE
-<img alt="본선 진출 기록" src="https://img.shields.io/badge/본선_진출_기록-27675e?style=flat-square"> &nbsp; `2026.10.08–10 본선 일정`
+<img alt="본선 진출" src="https://img.shields.io/badge/%EB%B3%B8%EC%84%A0_%EC%A7%84%EC%B6%9C-27675e?style=flat-square"> &nbsp; `2026.10.08–10`
 
 **제3회 CO-SHOW 연계 HOP Biohealth AI Challenge**  
 심리상담 데이터의 발화와 위험요인 분석을 기반으로 전문가 연결을 지원하는 AI 사전상담 프로토타입.
@@ -68,7 +68,7 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 ---
 
 ### 자리핏 FinAI Pro
-<img alt="개인 최종 제출 기록" src="https://img.shields.io/badge/개인_최종_제출_기록-40566a?style=flat-square"> &nbsp; `2026.09.07`
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.09.07`
 
 **2026 금융 AI Challenge**  
 상권 매출 예측과 창업금융 시뮬레이션을 결합한 웹 프로토타입.
@@ -88,7 +88,7 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 **충남 논벼 수확량 예측** &nbsp; `2026.11.23` · 학술제 발표자료  
 기상 데이터 기반 농업 생산량 예측 연구.
 
-**EXITFLOW NEXT** &nbsp; `2026.11` · 제출용 결과물 제작  
+**EXITFLOW NEXT** &nbsp; `2026.11` · 프로토타입 제작  
 엘리스 AI Challenge — 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색.
 
 **FOODSAFE / HACCP** &nbsp; `2026` · 데이터 분석·대시보드 개발  
@@ -108,7 +108,7 @@ GovTech 창업경진대회(08.20*) 및 뉴스빅데이터 해커톤(09.09*) — 
 **GOLDEN-LINK 119 · FIRE TRACE 119 · HOME-SHIELD 119** &nbsp; `2026.07–08` · 공모전 기획  
 제6회 소방안전 빅데이터 경진대회 — 화재 대응공백, 골든타임, 예방자원 최적배치(07.28 / 08.04 보고서).
 
-**STEEL BRIDGE AI** &nbsp; `2026` · 제출용 기획서 작성  
+**STEEL BRIDGE AI** &nbsp; `2026` · 기획서 작성  
 제14회 산업통상부 공공데이터 활용 아이디어 공모전 — 철강 수출시장 분석 및 기업 매칭.
 
 **글로벌 AI 로봇 해커톤** &nbsp; `2026` · 참가신청서·아이디어 작성  
@@ -116,7 +116,7 @@ AI 로봇 서비스 기획.
 
 <sub>Additional studies: 청소년 우울감 예측 · 자동차 데이터 분석 · 3D 실내 공간 배치</sub>
 
-<sub>날짜는 확인된 제출·진출·작성 기록 기준이며 *는 파일명 추정입니다. 기획·개발은 제출 실적과 구분하며, 순위·수상·상위 비율은 증빙 확인 후 추가합니다.</sub>
+<sub>날짜는 출품·본선 일정·작성 시점 기준(* 파일명 추정)입니다. 기획·개발 활동은 출품과 구분합니다.</sub>
 
 ## 04 · Technical Skills
 
