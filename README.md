@@ -3,47 +3,122 @@
 </p>
 
 <p align="center">
-  <strong>Quantitative Research &amp; Systematic Trading</strong><br>
-  금융시장을 연구하고, 다양한 공모전과 프로젝트에 도전합니다.
+  <strong>Quantitative Research &amp; Data Science</strong><br>
+  통계학을 기반으로 금융시장을 연구하고, 다양한 분야의 문제 해결에 도전합니다.
+</p>
+
+<p align="center">
+  <a href="#01--quantitative-research">Research</a> &nbsp;·&nbsp;
+  <a href="#02--competitions--hackathons">Competitions</a> &nbsp;·&nbsp;
+  <a href="#03--projects--proposals">Projects</a> &nbsp;·&nbsp;
+  <a href="#04--technical-skills">Skills</a>
 </p>
 
 ---
 
-## Research
+## 01 · Quantitative Research
 
-**QUANT ADAPTIVE / Quant Regime Lab**  
-`2026.11 – Present` · 개인 연구 진행 중
+### QUANT ADAPTIVE / Quant Regime Lab
 
-멀티에셋 ETF 데이터 분석, 시장 국면 추정, 자산배분 및 트레이딩 전략 연구.
+`2026.11.16 – Present` &nbsp; **Independent Research**
 
-데이터 수집·검증 완료 → 탐색적 분석 진행 → 국면 모델링·백테스트 예정
+9개 ETF와 VIX 데이터를 활용해 금융시장의 국면 변화와 자산별 위험 특성을 분석하고, 자산배분 및 시스템 트레이딩 전략으로 확장하는 개인 연구입니다.
 
-## Portfolio
+`Financial Time Series` `ETF` `Market Regime` `Portfolio Research`
 
-### 2026
+**Research roadmap**
 
-- `11.27–28` **BOND FLOW AX** · 현장문제 AX 업무혁신 해커톤 — **본선 참가**
-- `11.23` 충남 논벼 수확량 예측 · 학술제 — 발표자료 제작
-- `11` EXITFLOW NEXT · 엘리스 AI Challenge — 제출용 작품 제작
-- `11` AURORA TRUSTOPS · 삼일PwC AX 인재전쟁 — 프로토타입 개발
-- `11` HANA FACT TRACE · 금융정보 검증 — 파일럿 개발
-- `11.03` **EXITFLOW** · AI·디지털 기반 사회문제 해결 챌린지 — **1차 합격 · 기획서 제출 기록**
-- `10.11` MONEY ARRIVED · 금융사기 예방 영상 — 작품 기획
-- `10.08–10` **R.HOPE** · HOP Biohealth AI Challenge — **본선 진출 기록**
-- `10.06` 폐플라스틱 공급망 최적화 · 데이터+AI 혁신 챌린지 — 연구계획서 작성
-- `09.09*` FactData · 뉴스빅데이터 해커톤 — 기획서 작성
-- `09.07` **자리핏 FinAI Pro** · 금융 AI Challenge — **개인 최종 제출 기록**
-- `08.20*` FactData · GovTech 창업경진대회 — 기획서 작성
-- `08.04` FIRE TRACE 119 · 소방안전 빅데이터 — 데이터 활용 보고서
-- `07.28` GOLDEN-LINK 119 · HOME-SHIELD 119 — 소방안전 공모전 기획
-- `2026` FOODSAFE / HACCP · 식품안전 데이터 분석 — 대시보드 개발
-- `2026` STEEL BRIDGE AI · 산업통상부 공공데이터 공모전 — 기획서 작성
-- `2026` 글로벌 AI 로봇 해커톤 — 참가신청서·아이디어 작성
-- `2026` 청소년 우울감 예측 · 자동차 데이터 분석 · 3D 실내 공간 배치 — 학습·실험 프로젝트
+- [x] 금융 데이터 수집 및 품질 검증
+- [ ] 수익률·변동성 탐색적 분석 — 진행 중
+- [ ] 시장 국면 추정 및 포트폴리오 최적화
+- [ ] 트레이딩 전략 백테스트 및 리스크 평가
 
-<sub>날짜는 확인된 제출·진출·작성 시점 기준(* 파일명 추정). 본선 진출과 실제 참가를 구분하며, 기획 및 개발은 제출 실적을 의미하지 않습니다. 순위·수상·상위 비율은 증빙 확인 후 추가합니다.</sub>
+<sub>2026.11.25 멀티에셋 연구로 확장 · 후속 단계는 연구 계획</sub>
 
-## Skills & Interests
+## 02 · Competitions & Hackathons
+
+### BOND FLOW AX
+<img alt="본선 참가" src="https://img.shields.io/badge/본선_참가-27675e?style=flat-square"> &nbsp; `2026.11.27–28`
+
+**2026 현장문제 AX 업무혁신 아이디어 해커톤**  
+반도체 와이어 본딩 공정의 병목 완화를 위한 AI 생산계획 지원 및 가상공장 시뮬레이션.
+
+<sub>Manufacturing AI · Simulation · Optimization</sub>
+
+---
+
+### EXITFLOW
+<img alt="1차 합격" src="https://img.shields.io/badge/1차_합격-27675e?style=flat-square"> &nbsp; `2026.11.03 기획서 제출 기록`
+
+**2026 AI·디지털 기반 사회문제 해결 챌린지**  
+GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 안전 귀가 지원 서비스.
+
+<sub>GIS · Public Safety · Simulation</sub>
+
+---
+
+### R.HOPE
+<img alt="본선 진출 기록" src="https://img.shields.io/badge/본선_진출_기록-27675e?style=flat-square"> &nbsp; `2026.10.08–10 본선 일정`
+
+**제3회 CO-SHOW 연계 HOP Biohealth AI Challenge**  
+심리상담 데이터의 발화와 위험요인 분석을 기반으로 전문가 연결을 지원하는 AI 사전상담 프로토타입.
+
+<sub>NLP · Biohealth AI · Machine Learning</sub>
+
+---
+
+### 자리핏 FinAI Pro
+<img alt="개인 최종 제출 기록" src="https://img.shields.io/badge/개인_최종_제출_기록-40566a?style=flat-square"> &nbsp; `2026.09.07`
+
+**2026 금융 AI Challenge**  
+상권 매출 예측과 창업금융 시뮬레이션을 결합한 웹 프로토타입.
+
+<sub>Financial AI · Predictive Analytics</sub>
+
+## 03 · Projects & Proposals
+
+### Applied AI & Research
+
+**AURORA TRUSTOPS** &nbsp; `2026.11` · 프로토타입 개발  
+삼일PwC AX 인재전쟁 — 거래처 관계 분석과 승인 통제·감사 지원 AI.
+
+**HANA FACT TRACE** &nbsp; `2026.11` · 파일럿 개발  
+투자정보의 공시 시점 및 정정 이력 검증.
+
+**충남 논벼 수확량 예측** &nbsp; `2026.11.23` · 학술제 발표자료  
+기상 데이터 기반 농업 생산량 예측 연구.
+
+**EXITFLOW NEXT** &nbsp; `2026.11` · 제출용 결과물 제작  
+엘리스 AI Challenge — 개인 맞춤형 귀가 안내 및 자동 시나리오 탐색.
+
+**FOODSAFE / HACCP** &nbsp; `2026` · 데이터 분석·대시보드 개발  
+한국식품안전관리인증원 공공데이터 분석·활용 경진대회 관련 식품안전 우선관리 연구.
+
+### Competition Proposals
+
+**MONEY ARRIVED** &nbsp; `2026.10.11` · 작품 기획  
+금융사기 예방 AI 단편영화 시나리오 및 제작 설계.
+
+**폐플라스틱 공급망 최적화** &nbsp; `2026.10.06` · 연구계획서  
+데이터+AI 혁신 챌린지 — 시설입지 및 물류 경로 최적화.
+
+**FactData / GovTech** &nbsp; `2026.08–09*` · 공모전 기획  
+GovTech 창업경진대회(08.20*) 및 뉴스빅데이터 해커톤(09.09*) — 공공정책 정보의 유효성 검증.
+
+**GOLDEN-LINK 119 · FIRE TRACE 119 · HOME-SHIELD 119** &nbsp; `2026.07–08` · 공모전 기획  
+제6회 소방안전 빅데이터 경진대회 — 화재 대응공백, 골든타임, 예방자원 최적배치(07.28 / 08.04 보고서).
+
+**STEEL BRIDGE AI** &nbsp; `2026` · 제출용 기획서 작성  
+제14회 산업통상부 공공데이터 활용 아이디어 공모전 — 철강 수출시장 분석 및 기업 매칭.
+
+**글로벌 AI 로봇 해커톤** &nbsp; `2026` · 참가신청서·아이디어 작성  
+AI 로봇 서비스 기획.
+
+<sub>Additional studies: 청소년 우울감 예측 · 자동차 데이터 분석 · 3D 실내 공간 배치</sub>
+
+<sub>날짜는 확인된 제출·진출·작성 기록 기준이며 *는 파일명 추정입니다. 기획·개발은 제출 실적과 구분하며, 순위·수상·상위 비율은 증빙 확인 후 추가합니다.</sub>
+
+## 04 · Technical Skills
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-263b40?style=flat-square&amp;logo=python&amp;logoColor=white">
@@ -56,8 +131,10 @@
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-263b40?style=flat-square&amp;logo=streamlit&amp;logoColor=white">
 </p>
 
-Mathematical Statistics · Financial Time Series · Machine Learning · Systematic Trading
+**Statistics** — Probability · Mathematical Statistics · Multivariate Analysis  
+**Quant Finance** — Financial Time Series · Portfolio Research · Systematic Trading  
+**Machine Learning** — Classification · Regression · Model Validation
 
 ---
 
-<p align="center"><sub>Public portfolio · Original project repositories are private · Updated 2026.11.29</sub></p>
+<p align="center"><sub>Research · Experiment · Build<br>Original project repositories are private · Updated 2026.11.29</sub></p>
