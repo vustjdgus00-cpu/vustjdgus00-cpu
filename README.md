@@ -3,75 +3,76 @@
 </p>
 
 <p align="center">
-  통계적 사고를 기반으로 금융시장을 연구하고, 다양한 현실 문제에 도전합니다.<br>
-  <sub>Research in quantitative finance · Competitions · Data-driven projects</sub>
+  <strong>Quantitative Research &amp; Systematic Trading</strong><br>
+  통계적 사고로 금융시장을 연구하고, 다양한 공모전과 해커톤을 통해 현실 문제에 도전합니다.
 </p>
 
 <p align="center">
-  <a href="https://github.com/vustjdgus00-cpu/data-science-portfolio"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="ACTIVITIES.md"><strong>Activity timeline</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/vustjdgus00-cpu/data-science-portfolio/tree/main/projects/quant-regime-lab"><strong>Quant research</strong></a>
+  <a href="#01--research">Research</a> &nbsp;·&nbsp;
+  <a href="#02--competition-highlights">Competitions</a> &nbsp;·&nbsp;
+  <a href="ACTIVITIES.md">Full Portfolio &amp; Activity Record</a>
 </p>
 
-## Research
+## 01 / Research
 
-### [QUANT ADAPTIVE / Quant Regime Lab](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/quant-regime-lab.md)
+### QUANT ADAPTIVE
+**Independent research** · Since 2026.11 · In progress
 
-**Independent research · In progress**
+멀티에셋 ETF와 VIX를 기반으로 시장 국면, 자산배분 및 시스템 트레이딩을 연구합니다.
 
-9개 ETF와 VIX 기반의 금융 데이터 연구. 시장 국면과 자산배분, 퀀트 트레이딩 전략을 단계적으로 탐구합니다.
-
-`Data pipeline` → `Exploratory analysis` → `Regime modeling` → `Backtesting`
-
-현재 데이터 수집·품질검증 구현 및 탐색적 분석을 진행하고 있으며, 국면 모형과 백테스트는 후속 연구입니다.
-
-## Selected work
-
-| Project | Focus |
+| Research pipeline | Status |
 | :--- | :--- |
-| **BOND FLOW AX** | 제조 AX · 생산계획 및 가상공장 시뮬레이션 |
-| [**R.HOPE**](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/rhope-ai.md) | Biohealth AI · NLP 사전상담 프로토타입 |
-| [**EXITFLOW**](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/exitflow-next.md) | GIS · 인파 분산 및 안전 시뮬레이션 |
-| [**AURORA TRUSTOPS**](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/aurora-trustops.md) | Enterprise AI · 승인 통제 및 감사 |
-| [**HANA FACT TRACE**](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/hana-fact-trace.md) | Financial AI · 공시정보 검증 파일럿 |
-| [**FOODSAFE**](https://github.com/vustjdgus00-cpu/data-science-portfolio/blob/main/projects/foodsafe.md) | Data Science · 식품안전 데이터 분석 |
+| Data collection & quality control | Implemented |
+| Return, volatility & exploratory analysis | In progress |
+| Market regime modeling & allocation | Planned |
+| Backtesting & risk evaluation | Planned |
 
-[View all projects and selected code →](https://github.com/vustjdgus00-cpu/data-science-portfolio)
+**Research interests** — Mathematical Statistics · Financial Time Series · Portfolio Optimization · Statistical Learning
 
-## Competition & research timeline
+## 02 / Competition Highlights
 
-| Date | Activity |
-| :--- | :--- |
-| **2026.11.27–28** | BOND FLOW AX · 현장문제 AX 업무혁신 해커톤 본선 팀 프로젝트 |
-| **2026.11** | EXITFLOW · 사회문제 해결 공모전 1차 합격 기록 |
-| **2026.11** | AURORA TRUSTOPS · 삼일PwC AX 인재전쟁 프로젝트 |
-| **2026.10.08–10** | R.HOPE · HOP Biohealth AI Challenge 본선 일정 및 예선 통과 기록 |
-| **2026.09.07** | 자리핏 FinAI Pro · 금융 AI Challenge 제출 기록 |
+| Project / Event | Date | Milestone |
+| :--- | :--- | :--- |
+| **BOND FLOW AX**<br><sub>현장문제 AX 업무혁신 해커톤</sub> | 2026.11.27–28 | **본선 참가 기록** |
+| **EXITFLOW**<br><sub>AI·디지털 기반 사회문제 해결 챌린지</sub> | 2026.11.03 | **상세기획서 제출 · 1차 합격 기록** |
+| **R.HOPE**<br><sub>HOP Biohealth AI Challenge</sub> | 2026.10.08–10 | **본선 진출 기록** · 20팀 선발 규모 |
+| **자리핏 FinAI Pro**<br><sub>금융 AI Challenge</sub> | 2026.09.07 | **개인 최종 제출 기록** |
 
-[**전체 공모전·해커톤·기획서 연대기 보기 →**](ACTIVITIES.md)
+<sub>날짜는 제출 기록 또는 본선 일정 기준입니다. 선발 규모는 공고 기준이며 개인 순위나 백분위가 아닙니다. 수상·최종 순위는 증빙 확인 후 기재합니다.</sub>
 
-## Tools & interests
+## 03 / Selected Projects
+
+| Project | Field | Deliverable / stage |
+| :--- | :--- | :--- |
+| BOND FLOW AX | Manufacturing AX | 생산계획 · 가상공장 시뮬레이션 |
+| R.HOPE | Biohealth AI | 한국어 NLP 사전상담 프로토타입 |
+| EXITFLOW / NEXT | GIS & AI | 인파 분산 시뮬레이션 · 서비스 시제품 |
+| AURORA TRUSTOPS | Enterprise AI | 승인 통제 · 감사 지원 프로토타입 |
+| HANA FACT TRACE | Financial AI | 공시정보 검증 파일럿 |
+| FOODSAFE | Data Science | 식품안전 데이터 통합 · 대시보드 |
+| 자리핏 FinAI Pro | Financial AI | 상권 분석 · 창업금융 웹 프로토타입 |
+
+[**Full portfolio — 출품일 · 대회 진행 단계 · 기획서 작성 이력 →**](ACTIVITIES.md)
+
+## 04 / Technical Toolkit
 
 <p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-263b40?style=flat-square&logo=python&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-263b40?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-263b40?style=flat-square">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-263b40?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-263b40?style=flat-square&logo=numpy&logoColor=white">
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-263b40?style=flat-square&logo=scikitlearn&logoColor=white">
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-263b40?style=flat-square&logo=jupyter&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-263b40?style=flat-square&logo=git&logoColor=white">
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-263b40?style=flat-square&logo=streamlit&logoColor=white">
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-263b40?style=flat-square&amp;logo=pandas&amp;logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-263b40?style=flat-square&amp;logo=numpy&amp;logoColor=white">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-263b40?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-263b40?style=flat-square&amp;logo=jupyter&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-263b40?style=flat-square&amp;logo=git&amp;logoColor=white">
 </p>
 
-Mathematical Statistics · Financial Time Series · Machine Learning · Portfolio Optimization · Systematic Trading
-
 <details>
-<summary>English</summary>
+<summary>English introduction</summary>
 
-I aim to grow in quantitative research and systematic trading. Alongside independent financial research, I pursue competitions and hackathons across finance, industry and public data, developing skills in statistical analysis, implementation and rigorous validation.
+My long-term focus is quantitative research and systematic trading. I study statistics, financial time series, and machine learning while taking on applied AI projects, competitions, and hackathons across finance, industry, and public data. I prioritize reproducible research and distinguish planned work from validated results.
 
 </details>
 
 ---
 
-<sub>Research in progress is distinguished from demonstrated work. Project planning and participation do not imply awards. Team source code and sensitive materials remain private.</sub>
+<sub>Public profile: project summaries, documented milestones and research interests. Original project repositories are private. Source code is not linked from this profile.</sub>
