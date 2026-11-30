@@ -29,7 +29,7 @@
 **Research roadmap**
 
 - [x] 금융 데이터 수집 및 품질 검증
-- [ ] 수익률·변동성 탐색적 분석 — 진행 중
+- [x] 수익률·변동성·상관관계·최대 낙폭 기초 탐색적 분석
 - [ ] 시장 국면 추정 및 포트폴리오 최적화
 - [ ] 트레이딩 전략 백테스트 및 리스크 평가
 
@@ -85,6 +85,28 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 
 <sub>Financial AI · Predictive Analytics</sub>
 
+---
+
+### FactData / GovTech
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.08–09`
+
+**GovTech 창업경진대회 · 뉴스빅데이터 해커톤**  
+공공정책 정보의 유효성 검증.
+
+<sub>Public Data · Fact Verification · GovTech</sub>
+
+---
+
+### GOLDEN-LINK 119 · FIRE TRACE 119 · HOME-SHIELD 119
+<img alt="출품" src="https://img.shields.io/badge/%EC%B6%9C%ED%92%88-40566a?style=flat-square"> &nbsp; `2026.07–08`
+
+**제6회 소방안전 빅데이터 활용 및 아이디어 경진대회**  
+화재 대응공백, 골든타임 및 예방자원 최적배치.
+
+**GOLDEN-LINK 119** &nbsp; <img alt="본선 진출" src="https://img.shields.io/badge/%EB%B3%B8%EC%84%A0_%EC%A7%84%EC%B6%9C-27675e?style=flat-square">
+
+<sub>Disaster Response · Spatial Analytics · Public Safety</sub>
+
 ## 03 · Projects & Proposals
 
 ### Applied AI & Research
@@ -108,12 +130,6 @@ GIS와 인파 분산 시뮬레이션을 활용한 대규모 행사 종료 후 �
 
 **폐플라스틱 공급망 최적화** &nbsp; `2026.10.06` · 연구계획서  
 데이터+AI 혁신 챌린지 — 시설입지 및 물류 경로 최적화.
-
-**FactData / GovTech** &nbsp; `2026.08–09*` · 공모전 기획  
-GovTech 창업경진대회(08.20*) 및 뉴스빅데이터 해커톤(09.09*) — 공공정책 정보의 유효성 검증.
-
-**GOLDEN-LINK 119 · FIRE TRACE 119 · HOME-SHIELD 119** &nbsp; `2026.07–08` · 공모전 기획  
-제6회 소방안전 빅데이터 경진대회 — 화재 대응공백, 골든타임, 예방자원 최적배치(07.28 / 08.04 보고서).
 
 **STEEL BRIDGE AI** &nbsp; `2026` · 기획서 작성  
 제14회 산업통상부 공공데이터 활용 아이디어 공모전 — 철강 수출시장 분석 및 기업 매칭.
@@ -144,4 +160,4 @@ AI 로봇 서비스 기획.
 
 ---
 
-<p align="center"><sub>Research · Experiment · Build<br>Original project repositories are private · Updated 2026.11.29</sub></p>
+<p align="center"><sub>Research · Experiment · Build<br>Original project repositories are private · Updated 2026.11.30</sub></p>
